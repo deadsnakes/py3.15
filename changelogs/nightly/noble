@@ -1,3 +1,9 @@
+python3.15 (3.15.2-363-g23e1562cff-1+noble1) noble; urgency=medium
+
+  * Update to v3.15.2-363-g23e1562cff.
+
+ -- Anthony Sottile <asottile@umich.edu>  Mon, 30 Nov 2026 20:01:11 +0000
+
 python3.15 (3.15.2-297-g97b5aea2fb-1+noble1) noble; urgency=medium
 
   * Update to v3.15.2-297-g97b5aea2fb.
