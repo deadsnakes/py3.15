@@ -1,3 +1,9 @@
+python3.15 (3.15.3-127-g14ae5aef75-1+resolute1) resolute; urgency=medium
+
+  * Update to v3.15.3-127-g14ae5aef75.
+
+ -- Anthony Sottile (deadsnakes) <asottile+deadsnakes@umich.edu>  Sat, 19 Dec 2026 14:38:14 +0000
+
 python3.15 (3.15.3-112-g7d61db08ec-1+resolute1) resolute; urgency=medium
 
   * Update to v3.15.3-112-g7d61db08ec.
